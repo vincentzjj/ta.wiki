@@ -15,7 +15,7 @@ Pin 12 D_out is collected to RSP GPIO9(MISO). Pin 11 D_in is collected to RSP GP
 
  
 The temperature sensor is used for detecting the temperature. It has 3 Pin device 
-![temperature sensor](https://www.google.co.uk/search?q=tmp36+temperature+sensor+pin&espv=2&source=lnms&tbm=isch&sa=X&ved=0ahUKEwijoOTlpqvTAhXEvBoKHYvUDeIQ_AUIBigB&biw=1920&bih=925#imgrc=wgVifCWUHCaYyM:)
+![temperature sensor](http://selfbuilt.net/shop/Analog-Devices-TMP36-temperature-sensor)
 Vin is collected to +3.3V. Vout is collected to ADC Pin 2. Gnd is collected to ground.
 
 LDR 
