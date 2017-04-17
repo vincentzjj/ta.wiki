@@ -23,8 +23,7 @@ LDR
 It is used for detecting the fault error of the ADC and the temperature sensors. If the operation of LDR and Temperature Sensor does not show the result, it indicates the error of the ADC. Otherwise, the circuit may occur the fault.
 
 The below figures shows the collection and the layout of the circuit between Raspberry and the circuit board.
-![Layout](https://drive.google.com/open?id=0B3HqeocpmdM4N0g4ejdQRjljM0U)
-
+![Layout](https://lh6.googleusercontent.com/WMmQ8eiDofj38B6E8T2K2mxAjyGCqj5k9dhEYLSOzsA4eDLc6b3WUgqOjXrKNNtV7YVZFKVCS5No3Sc=w1920-h974-rw)
 
 
 
