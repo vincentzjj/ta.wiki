@@ -10,6 +10,7 @@ Light Dependent Resistor(LDR);
 The MCP3008 ADC is a 10 bit with 8 channel ADC.
 
 The Channel 0 and Channel 1 have been used. Channel 0 is connected to the LDR. Channel 1 is connected to the TMP36. These channels are used as the input data for the ADC as the analog channel.
+![MCP3008](https://cdn-learn.adafruit.com/assets/assets/000/001/353/medium800/raspberry_pi_cosm-mcp-3008.gif?1447977183)
 Pin 16 Vdd is connected to +3.3V. Pin 15 Vref is connected to +3.3V. Pin 14 AGND is connected to ground. Pin 13 CLK is  connected to RSP GPIO11(SCLK).
 Pin 12 D_out is collected to RSP GPIO9(MISO). Pin 11 D_in is connected to RSP GPIO10(MOSI). Pin 10 CS is connected to GPIO8. Pin 9 DGND is connected to ground.
 
