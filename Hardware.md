@@ -13,7 +13,7 @@ The Channel 0 and Channel 1 have been used. Channel 0 is connected to the LDR. C
 Pin 16 Vdd is connected to +3.3V. Pin 15 Vref is connected to +3.3V. Pin 14 AGND is connected to ground. Pin 13 CLK is  connected to RSP GPIO11(SCLK).
 Pin 12 D_out is collected to RSP GPIO9(MISO). Pin 11 D_in is connected to RSP GPIO10(MOSI). Pin 10 CS is connected to GPIO8. Pin 9 DGND is connected to ground.
 
-[TMP](http://selfbuilt.net/images/diagrams/TMP36-pinout.svg)
+![TMP](http://selfbuilt.net/images/diagrams/TMP36-pinout.svg)
 The temperature sensor is used for detecting the temperature. It has 3 Pin device 
 
 Vin is  connected to +3.3V. Vout is collected to ADC Pin 2. Gnd is connected to ground.
