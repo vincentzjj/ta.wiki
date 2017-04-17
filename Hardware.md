@@ -22,3 +22,7 @@ LDR
 It is used for detecting the fault error of the ADC and the temperature sensors. If the operation of LDR and Temperature Sensor does not show the result, it indicates the error of the ADC. Otherwise, the circuit may occur the fault.
 
 
+
+
+
+
