@@ -31,9 +31,7 @@ It is used for detecting the fault error of the ADC and the temperature sensors.
 
 The below figures shows the collection and the layout of the circuit between Raspberry and the circuit board.
 
-![Circuit Layout](https://lh6.googleusercontent.com/3yGccgdVRHmPS14Pr4pXxEFlJHV5Xm3TyB1cAQlkP_IoNf77kSnzdL2FUAoQGIP4VwMkHon13Cd5lkM=w1920-h974-rw)
-
-![Circuit Layout](https://lh6.googleusercontent.com/LZMbPQEn35nIW8P-9kCmyWAFm0_49pgvIVCjuiY2gl14MyvUB739Roh23X0je_garb2b3Foi0EFnnfY=w1920-h974-rw)
+![Circuit](https://lh6.googleusercontent.com/LZMbPQEn35nIW8P-9kCmyWAFm0_49pgvIVCjuiY2gl14MyvUB739Roh23X0je_garb2b3Foi0EFnnfY=w1920-h974-rw)
 
 
 
