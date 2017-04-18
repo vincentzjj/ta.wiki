@@ -7,24 +7,33 @@ TMP36 Temperature Sensor;
 10 k Resistor;
 Light Dependent Resistor(LDR);
 
-The MCP3008 ADC is a 10 bit with 8 channel ADC.
+Raspberry pi
+The below diagram shows the pins of the raspberry pi.
+![Pin](http://elinux.org/images/5/5c/Pi-GPIO-header.png)
+In this circuit design. 4 GPIO pins and +3.3V and ground pins are used. 
 
+The MCP3008 ADC is a 10 bit with 8 channel ADC.
 The Channel 0 and Channel 1 have been used. Channel 0 is connected to the LDR. Channel 1 is connected to the TMP36. These channels are used as the input data for the ADC as the analog channel.
 ![MCP3008](https://cdn-learn.adafruit.com/assets/assets/000/001/353/medium800/raspberry_pi_cosm-mcp-3008.gif?1447977183)
 Pin 16 Vdd is connected to +3.3V. Pin 15 Vref is connected to +3.3V. Pin 14 AGND is connected to ground. Pin 13 CLK is  connected to RSP GPIO11(SCLK).
 Pin 12 D_out is collected to RSP GPIO9(MISO). Pin 11 D_in is connected to RSP GPIO10(MOSI). Pin 10 CS is connected to GPIO8. Pin 9 DGND is connected to ground.
 
 ![TMP](http://selfbuilt.net/images/diagrams/TMP36-pinout.svg)
+
 The temperature sensor is used for detecting the temperature. It has 3 Pin device 
 
 Vin is  connected to +3.3V. Vout is collected to ADC Pin 2. Gnd is connected to ground.
+
+
 
 LDR 
 It is used for detecting the fault error of the ADC and the temperature sensors. If the operation of LDR and Temperature Sensor does not show the result, it indicates the error of the ADC. Otherwise, the circuit may occur the fault.
 
 The below figures shows the collection and the layout of the circuit between Raspberry and the circuit board.
-![Circuit](https://drive.google.com/file/d/0By8DwXEyCBsISDZUTVpTZ2o4anM/view?usp=sharing)
 
+![Circuit Layout](https://lh6.googleusercontent.com/3yGccgdVRHmPS14Pr4pXxEFlJHV5Xm3TyB1cAQlkP_IoNf77kSnzdL2FUAoQGIP4VwMkHon13Cd5lkM=w1920-h974-rw)
+
+![Circuit Layout](https://lh6.googleusercontent.com/LZMbPQEn35nIW8P-9kCmyWAFm0_49pgvIVCjuiY2gl14MyvUB739Roh23X0je_garb2b3Foi0EFnnfY=w1920-h974-rw)
 
 
 
