@@ -25,8 +25,13 @@ In this section, 2 kinds of programming languages were used. At first, Python wa
 ![Screen](https://lh5.googleusercontent.com/019JvP2Qo1gFb_HpCJuAO-jHcEleqQu9joj6OZ92MtfNpVhJVZlAC0p3J-f42HOrTTHdVkc5E1HQgO8=w1920-h974-rw)
 
 As we can see in the picture, when the temperature is lower than 23, it shows ''temperature is OK'', and when higher than 23, it shows''warning!''.
+The youtube link is https://www.youtube.com/watch?v=RW4Ff7xnhxM
+
+
 # 2. C++
 In this program, the functions were divided into 3 parts:'MCP3008','adcreader' and 'window'. 'MCP3008' is used to define the pins and the function of MCP3008 chip. 'adcreader' is used to read data from MCP3008 and translate integer values into temperature values in degree Celsius. 'window' is used to build the GUI interface to show temperature onto the screen. All these 3 parts contains both source file and head file.  
+
+![result](https://lh5.googleusercontent.com/CSd0g-VqexWeAxYm8j3EifCOsR-8gTnu0hxDjQMtX8MyB4nOkTIaBQvZ--dmUF5TpeVgb3peowrE2JI=w1920-h974-rw)
 As we can see in the picture, the temperature runs in a line chart showing real-time changes.
-      
+  The youtube link is https://www.youtube.com/watch?v=T5zhtI7FKzE    
  
