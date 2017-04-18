@@ -40,11 +40,12 @@ It is used for detecting the fault error of the ADC and the temperature sensors.
 **### Layout and Connection**
 The below figures shows the collection and the layout of the circuit between Raspberry and the circuit board.
 
+This is the connection of the circuit on the breadboard
 This is the total circuit connection with the breadboard and the raspberry pi
 
 ![clo](https://lh5.googleusercontent.com/gLrvMfHdDwM0ON5xfQrONPJQkG6TgHAmkj2lTPfnzS4-zaxKYfW3H2hzCb9GRdomU7iJIy_WSY9NsTg=w1920-h974-rw)
 
-This is the connection of the circuit on the breadboard
+This is the total circuit connection with the breadboard and the raspberry pi
 ![wqe](https://lh3.googleusercontent.com/uLI6iJAo6X993vHWxd9RiwsFedTQUn06Kx7M_JGZR5SP4_1BO0gjGo4bRnBvqDKgiFUWqezn2b1m4qM=w1920-h974-rw)
 
 
