@@ -21,6 +21,9 @@ In this section, 2 kinds of programming languages were used. At first, Python wa
   else:
        print("temprature is ok")
   It is used to show the temperature on the screen. In this program, the temperature limit was set 23 degree. When the temperature detected is over 23 degree, warning will be set.
+
+![Screen](https://lh5.googleusercontent.com/019JvP2Qo1gFb_HpCJuAO-jHcEleqQu9joj6OZ92MtfNpVhJVZlAC0p3J-f42HOrTTHdVkc5E1HQgO8=w1920-h974-rw)
+
 As we can see in the picture, when the temperature is lower than 23, it shows ''temperature is OK'', and when higher than 23, it shows''warning!''.
 # 2. C++
 In this program, the functions were divided into 3 parts:'MCP3008','adcreader' and 'window'. 'MCP3008' is used to define the pins and the function of MCP3008 chip. 'adcreader' is used to read data from MCP3008 and translate integer values into temperature values in degree Celsius. 'window' is used to build the GUI interface to show temperature onto the screen. All these 3 parts contains both source file and head file.  
